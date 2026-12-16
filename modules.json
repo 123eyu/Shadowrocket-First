@@ -486,6 +486,24 @@
     "_searchKeywords": "🅳🅴🆅🆃🅾🅾🅻 配置调试工具，以编辑参数的方式测试隐式参数及各项规则。新手用户不建议使用 lowertop shadowrocket-first"
   },
   {
+    "name": "🆂🅸🆁🅸🅻🅻🅼 Siri 大模型",
+    "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/SiriLLM.module",
+    "description": "把 Siri 的通用问答和画图改成用你自己的大模型，写作工具和视觉智能也一并接管，每一项都能单独开关。 支持 Grok / Claude / GPT / Gemini / DeepSeek 和 OpenAI 兼容中转，设置面板里还能添加自己的服务商。 密钥和模型名可以在模块参数里填，也可以在设置面板里改：iOS 设置 → 千问 → 反馈与申诉。 Shadowrocket 须 2.2.94 (3543) 及以上版本。",
+    "author": {
+      "name": "LOWERTOP",
+      "url": "https://github.com/LOWERTOP",
+      "username": "LOWERTOP"
+    },
+    "authorAvatar": "https://github.com/LOWERTOP.png?size=64",
+    "icon": "https://raw.githubusercontent.com/githubdulong/Script/master/BabyBackup/icons/siri-llm.png",
+    "sourceName": "Shadowrocket-First",
+    "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FSiriLLM.module",
+    "isDubious": false,
+    "fromMyRepo": true,
+    "_searchKeywords": "🆂🅸🆁🅸🅻🅻🅼 siri 大模型 把 siri 的通用问答和画图改成用你自己的大模型，写作工具和视觉智能也一并接管，每一项都能单独开关。 支持 grok / claude / gpt / gemini / deepseek 和 openai 兼容中转，设置面板里还能添加自己的服务商。 密钥和模型名可以在模块参数里填，也可以在设置面板里改：ios 设置 → 千问 → 反馈与申诉。 shadowrocket 须 2.2.94 (3543) 及以上版本。 lowertop shadowrocket-first"
+  },
+  {
     "name": "🆂🅿🅾🆃🅸🅵🆈 声破天解锁",
     "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Spotify.sgmodule",
     "description": "会员配置、首页与播放页去广告，集成歌词补全，默认启用双语翻译。支持编辑参数，可以调整歌词部分选项，增加百度翻译开放平台服务以增强翻译成功率。模块的生效需要开启HTTP/2解密。脚本来源：Reukix",
