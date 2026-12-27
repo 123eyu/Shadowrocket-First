@@ -72,6 +72,24 @@
     "_searchKeywords": "🅳🅸🆂🅲🅾🆁🅳 discord 自动翻译 调用 google 翻译为 discord 历史消息生成双语对照，支持自定义翻译条目数量、目标语言及对应旗帜；新消息可能需重新进入频道触发刷新 lowertop shadowrocket-first"
   },
   {
+    "name": "🆈🅾🆄🆃🆄🅱🅴 双语字幕",
+    "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/YouTubSub.module",
+    "description": "拦截 YouTube 原文字幕并实时翻译，内置五级引擎自动回退（百度 API -> Edge -> 腾讯 TranSmart -> Google GTX -> Google Dict），支持多种显示模式、同语言跳过、15 分钟冷却记忆、短缓存去重及长视频超时保底。",
+    "author": {
+      "name": "LOWERTOP",
+      "url": "https://github.com/LOWERTOP",
+      "username": "LOWERTOP"
+    },
+    "authorAvatar": "https://github.com/LOWERTOP.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/YouTube_01.png",
+    "sourceName": "Shadowrocket-First",
+    "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FYouTubSub.module",
+    "isDubious": false,
+    "fromMyRepo": true,
+    "_searchKeywords": "🆈🅾🆄🆃🆄🅱🅴 双语字幕 拦截 youtube 原文字幕并实时翻译，内置五级引擎自动回退（百度 api -> edge -> 腾讯 transmart -> google gtx -> google dict），支持多种显示模式、同语言跳过、15 分钟冷却记忆、短缓存去重及长视频超时保底。 lowertop shadowrocket-first"
+  },
+  {
     "name": "🅷🅾🅽🅶🅶🆄🅾 红果果皮箱",
     "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/HongGuo.module",
     "description": "红果短剧去除部分广告。模块仅为自用，不承诺完全去除相应服务的广告",
@@ -506,7 +524,7 @@
   {
     "name": "🆂🅿🅾🆃🅸🅵🆈 声破天解锁",
     "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Spotify.sgmodule",
-    "description": "会员配置、首页与播放页去广告，集成歌词补全，默认启用双语翻译。支持编辑参数，可以调整歌词部分选项，增加百度翻译开放平台服务以增强翻译成功率。模块的生效需要开启HTTP/2解密。脚本来源：Reukix。Based on @Reukix v2026.12.24.1",
+    "description": "会员配置、首页与播放页去广告，集成歌词补全，默认启用双语翻译。支持七级翻译自动回退（网易人工 → 百度 API → Edge → 腾讯 TranSmart → Google GTX → Google Dict → MyMemory），内置 15 分钟失败冷却记忆、同语言跳过与繁转简处理。模块的生效需要开启HTTP/2解密。Based on @Reukix v2026.12.24.1",
     "author": {
       "name": "LOWERTOP",
       "url": "https://github.com/LOWERTOP",
@@ -519,7 +537,7 @@
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FSpotify.sgmodule",
     "isDubious": false,
     "fromMyRepo": true,
-    "_searchKeywords": "🆂🅿🅾🆃🅸🅵🆈 声破天解锁 会员配置、首页与播放页去广告，集成歌词补全，默认启用双语翻译。支持编辑参数，可以调整歌词部分选项，增加百度翻译开放平台服务以增强翻译成功率。模块的生效需要开启http/2解密。脚本来源：reukix。based on @reukix v2026.12.24.1 lowertop shadowrocket-first"
+    "_searchKeywords": "🆂🅿🅾🆃🅸🅵🆈 声破天解锁 会员配置、首页与播放页去广告，集成歌词补全，默认启用双语翻译。支持七级翻译自动回退（网易人工 → 百度 api → edge → 腾讯 transmart → google gtx → google dict → mymemory），内置 15 分钟失败冷却记忆、同语言跳过与繁转简处理。模块的生效需要开启http/2解密。based on @reukix v2026.12.24.1 lowertop shadowrocket-first"
   },
   {
     "name": "Spotify Premium",
