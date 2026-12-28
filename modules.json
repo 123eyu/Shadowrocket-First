@@ -54,9 +54,9 @@
     "_searchKeywords": "boxjs http://boxjs.com chavyleung scripts"
   },
   {
-    "name": "🅳🅸🆂🅲🅾🆁🅳 Discord 自动翻译",
+    "name": "🅳🅸🆂🅲🅾🆁🅳 自动翻译",
     "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Discord.sgmodule",
-    "description": "调用 Google 翻译为 Discord 历史消息生成双语对照，支持自定义翻译条目数量、目标语言及对应旗帜；新消息可能需重新进入频道触发刷新",
+    "description": "为 Discord 消息生成双语对照，内置五级翻译引擎自动回退（百度 API → Edge → 腾讯 TranSmart → Google GTX → Google Dict），支持语法占位符保护、消息级短缓存、15 分钟失败冷却及译文位置选项；新消息可能需重新进入频道触发刷新。",
     "author": {
       "name": "LOWERTOP",
       "url": "https://github.com/LOWERTOP",
@@ -69,10 +69,10 @@
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FDiscord.sgmodule",
     "isDubious": false,
     "fromMyRepo": true,
-    "_searchKeywords": "🅳🅸🆂🅲🅾🆁🅳 discord 自动翻译 调用 google 翻译为 discord 历史消息生成双语对照，支持自定义翻译条目数量、目标语言及对应旗帜；新消息可能需重新进入频道触发刷新 lowertop shadowrocket-first"
+    "_searchKeywords": "🅳🅸🆂🅲🅾🆁🅳 自动翻译 为 discord 消息生成双语对照，内置五级翻译引擎自动回退（百度 api → edge → 腾讯 transmart → google gtx → google dict），支持语法占位符保护、消息级短缓存、15 分钟失败冷却及译文位置选项；新消息可能需重新进入频道触发刷新。 lowertop shadowrocket-first"
   },
   {
-    "name": "🆈🅾🆄🆃🆄🅱🅴 双语字幕",
+    "name": "🆈🅾🆄🆃🆄🅱🅴 双语油管",
     "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/YouTubSub.module",
     "description": "拦截 YouTube 原文字幕并实时翻译，内置五级引擎自动回退（百度 API -> Edge -> 腾讯 TranSmart -> Google GTX -> Google Dict），支持多种显示模式、同语言跳过、15 分钟冷却记忆、短缓存去重及长视频超时保底。",
     "author": {
@@ -87,7 +87,61 @@
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FYouTubSub.module",
     "isDubious": false,
     "fromMyRepo": true,
-    "_searchKeywords": "🆈🅾🆄🆃🆄🅱🅴 双语字幕 拦截 youtube 原文字幕并实时翻译，内置五级引擎自动回退（百度 api -> edge -> 腾讯 transmart -> google gtx -> google dict），支持多种显示模式、同语言跳过、15 分钟冷却记忆、短缓存去重及长视频超时保底。 lowertop shadowrocket-first"
+    "_searchKeywords": "🆈🅾🆄🆃🆄🅱🅴 双语油管 拦截 youtube 原文字幕并实时翻译，内置五级引擎自动回退（百度 api -> edge -> 腾讯 transmart -> google gtx -> google dict），支持多种显示模式、同语言跳过、15 分钟冷却记忆、短缓存去重及长视频超时保底。 lowertop shadowrocket-first"
+  },
+  {
+    "name": "🆂🅿🅾🆃🅸🅵🆈 声田增强",
+    "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Spotify.sgmodule",
+    "description": "去广告与歌词补全，默认启用双语歌词。支持七级翻译自动回退（网易人工 → 百度 API → Edge → 腾讯 TranSmart → Google GTX → Google Dict → MyMemory），内置 15 分钟失败冷却记忆、同语言跳过与繁转简处理。集成会员配置、首页与播放页去广告等。模块的生效需要开启HTTP/2解密。Based on @Reukix v2026.12.24.1",
+    "author": {
+      "name": "LOWERTOP",
+      "url": "https://github.com/LOWERTOP",
+      "username": "LOWERTOP"
+    },
+    "authorAvatar": "https://github.com/LOWERTOP.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Spotify_01.png",
+    "sourceName": "Shadowrocket-First",
+    "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FSpotify.sgmodule",
+    "isDubious": false,
+    "fromMyRepo": true,
+    "_searchKeywords": "🆂🅿🅾🆃🅸🅵🆈 声田增强 去广告与歌词补全，默认启用双语歌词。支持七级翻译自动回退（网易人工 → 百度 api → edge → 腾讯 transmart → google gtx → google dict → mymemory），内置 15 分钟失败冷却记忆、同语言跳过与繁转简处理。集成会员配置、首页与播放页去广告等。模块的生效需要开启http/2解密。based on @reukix v2026.12.24.1 lowertop shadowrocket-first"
+  },
+  {
+    "name": "Spotify Premium",
+    "rawURL": "https://raw.githubusercontent.com/Reukix/ukix/main/Script/Spotify.sgmodule",
+    "description": "会员配置、首页与播放页去广告，集成歌词补全和双语翻译",
+    "author": {
+      "name": "Reukix",
+      "url": "https://github.com/Reukix",
+      "username": "Reukix"
+    },
+    "authorAvatar": "https://github.com/Reukix.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Spotify_01.png",
+    "sourceName": "ukix",
+    "sourceURL": "https://github.com/Reukix/ukix",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FReukix%2Fukix%2Fmain%2FScript%2FSpotify.sgmodule",
+    "isDubious": false,
+    "fromMyRepo": true,
+    "_searchKeywords": "spotify premium 会员配置、首页与播放页去广告，集成歌词补全和双语翻译 reukix ukix"
+  },
+  {
+    "name": "🆂🅸🆁🅸🅻🅻🅼 Siri 大模型",
+    "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/SiriLLM.module",
+    "description": "把 Siri 的通用问答、画图、写作与视觉智能修改成自定义大模型。须在编辑参数内填写相关内容，或在设置面板里调整：iOS 设置 → 千问 → 反馈与申诉。Shadowrocket 需要 2.2.94 (3543) 及以上版本才能获得完整支持，低于此版本则仅支持在编辑参数中调整主要参数，其他参数的设置需要在设置面板中调整。",
+    "author": {
+      "name": "LOWERTOP",
+      "url": "https://github.com/LOWERTOP",
+      "username": "LOWERTOP"
+    },
+    "authorAvatar": "https://github.com/LOWERTOP.png?size=64",
+    "icon": "https://raw.githubusercontent.com/SirilLM/siri-llm/main/icons/siri-llm.png",
+    "sourceName": "Shadowrocket-First",
+    "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FSiriLLM.module",
+    "isDubious": false,
+    "fromMyRepo": true,
+    "_searchKeywords": "🆂🅸🆁🅸🅻🅻🅼 siri 大模型 把 siri 的通用问答、画图、写作与视觉智能修改成自定义大模型。须在编辑参数内填写相关内容，或在设置面板里调整：ios 设置 → 千问 → 反馈与申诉。shadowrocket 需要 2.2.94 (3543) 及以上版本才能获得完整支持，低于此版本则仅支持在编辑参数中调整主要参数，其他参数的设置需要在设置面板中调整。 lowertop shadowrocket-first"
   },
   {
     "name": "🅷🅾🅽🅶🅶🆄🅾 红果果皮箱",
@@ -99,7 +153,7 @@
       "username": "LOWERTOP"
     },
     "authorAvatar": "https://github.com/LOWERTOP.png?size=64",
-    "icon": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/refs/heads/main/img/hongguo.png",
+    "icon": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/img/hongguo.png",
     "sourceName": "Shadowrocket-First",
     "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FHongGuo.module",
@@ -297,7 +351,7 @@
       "username": "LOWERTOP"
     },
     "authorAvatar": "https://github.com/LOWERTOP.png?size=64",
-    "icon": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/refs/heads/main/img/WiFi_calling.png",
+    "icon": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/img/WiFi_calling.png",
     "sourceName": "Shadowrocket-First",
     "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FWiFiCallingHK.sgmodule",
@@ -315,7 +369,7 @@
       "username": "LOWERTOP"
     },
     "authorAvatar": "https://github.com/LOWERTOP.png?size=64",
-    "icon": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/refs/heads/main/img/WiFi_calling.png",
+    "icon": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/img/WiFi_calling.png",
     "sourceName": "Shadowrocket-First",
     "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FWiFiCallingUS.sgmodule",
@@ -333,7 +387,7 @@
       "username": "LOWERTOP"
     },
     "authorAvatar": "https://github.com/LOWERTOP.png?size=64",
-    "icon": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/refs/heads/main/img/WiFi_calling.png",
+    "icon": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/img/WiFi_calling.png",
     "sourceName": "Shadowrocket-First",
     "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FWiFiCallingUK.sgmodule",
@@ -502,60 +556,6 @@
     "isDubious": false,
     "fromMyRepo": true,
     "_searchKeywords": "🅳🅴🆅🆃🅾🅾🅻 配置调试工具，以编辑参数的方式测试隐式参数及各项规则。新手用户不建议使用 lowertop shadowrocket-first"
-  },
-  {
-    "name": "🆂🅸🆁🅸🅻🅻🅼 Siri 大模型",
-    "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/SiriLLM.module",
-    "description": "把 Siri 的通用问答、画图、写作与视觉智能修改成自定义大模型。须在编辑参数内填写相关内容，或在设置面板里调整：iOS 设置 → 千问 → 反馈与申诉。Shadowrocket 需要 2.2.94 (3543) 及以上版本才能获得完整支持，低于此版本则仅支持在编辑参数中调整主要参数，其他参数的设置需要在设置面板中调整。",
-    "author": {
-      "name": "LOWERTOP",
-      "url": "https://github.com/LOWERTOP",
-      "username": "LOWERTOP"
-    },
-    "authorAvatar": "https://github.com/LOWERTOP.png?size=64",
-    "icon": "https://raw.githubusercontent.com/SirilLM/siri-llm/main/icons/siri-llm.png",
-    "sourceName": "Shadowrocket-First",
-    "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FSiriLLM.module",
-    "isDubious": false,
-    "fromMyRepo": true,
-    "_searchKeywords": "🆂🅸🆁🅸🅻🅻🅼 siri 大模型 把 siri 的通用问答、画图、写作与视觉智能修改成自定义大模型。须在编辑参数内填写相关内容，或在设置面板里调整：ios 设置 → 千问 → 反馈与申诉。shadowrocket 需要 2.2.94 (3543) 及以上版本才能获得完整支持，低于此版本则仅支持在编辑参数中调整主要参数，其他参数的设置需要在设置面板中调整。 lowertop shadowrocket-first"
-  },
-  {
-    "name": "🆂🅿🅾🆃🅸🅵🆈 声破天解锁",
-    "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Spotify.sgmodule",
-    "description": "会员配置、首页与播放页去广告，集成歌词补全，默认启用双语翻译。支持七级翻译自动回退（网易人工 → 百度 API → Edge → 腾讯 TranSmart → Google GTX → Google Dict → MyMemory），内置 15 分钟失败冷却记忆、同语言跳过与繁转简处理。模块的生效需要开启HTTP/2解密。Based on @Reukix v2026.12.24.1",
-    "author": {
-      "name": "LOWERTOP",
-      "url": "https://github.com/LOWERTOP",
-      "username": "LOWERTOP"
-    },
-    "authorAvatar": "https://github.com/LOWERTOP.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Spotify_01.png",
-    "sourceName": "Shadowrocket-First",
-    "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FSpotify.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": true,
-    "_searchKeywords": "🆂🅿🅾🆃🅸🅵🆈 声破天解锁 会员配置、首页与播放页去广告，集成歌词补全，默认启用双语翻译。支持七级翻译自动回退（网易人工 → 百度 api → edge → 腾讯 transmart → google gtx → google dict → mymemory），内置 15 分钟失败冷却记忆、同语言跳过与繁转简处理。模块的生效需要开启http/2解密。based on @reukix v2026.12.24.1 lowertop shadowrocket-first"
-  },
-  {
-    "name": "Spotify Premium",
-    "rawURL": "https://raw.githubusercontent.com/Reukix/ukix/main/Script/Spotify.sgmodule",
-    "description": "会员配置、首页与播放页去广告，集成歌词补全和双语翻译",
-    "author": {
-      "name": "Reukix",
-      "url": "https://github.com/Reukix",
-      "username": "Reukix"
-    },
-    "authorAvatar": "https://github.com/Reukix.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Spotify_01.png",
-    "sourceName": "ukix",
-    "sourceURL": "https://github.com/Reukix/ukix",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FReukix%2Fukix%2Fmain%2FScript%2FSpotify.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": true,
-    "_searchKeywords": "spotify premium 会员配置、首页与播放页去广告，集成歌词补全和双语翻译 reukix ukix"
   },
   {
     "name": "YouTubeNoAds",
@@ -747,7 +747,7 @@
       "username": "app2smile"
     },
     "authorAvatar": "https://github.com/app2smile.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/tieba.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Tieba.png",
     "sourceName": "rules",
     "sourceURL": "https://github.com/app2smile/rules",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fapp2smile%2Frules%2Fmaster%2Fmodule%2Ftieba.sgmodule",
@@ -1971,7 +1971,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/baidumap.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/BaiduMap.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FB%2F%25E7%2599%25BE%25E5%25BA%25A6%25E5%259C%25B0%25E5%259B%25BE%2Fbaidumap.sgmodule",
@@ -2025,7 +2025,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/baidutranslate.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/BaiduTranslate.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FB%2F%25E7%2599%25BE%25E5%25BA%25A6%25E7%25BF%25BB%25E8%25AF%2591%2Fbaidutranslate.sgmodule",
@@ -2133,7 +2133,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/boohee.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/BooHee.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FB%2F%25E8%2596%2584%25E8%258D%25B7%25E5%2581%25A5%25E5%25BA%25B7%2Fboohee.sgmodule",
@@ -2727,7 +2727,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/duitang.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/DuiTang.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FD%2F%25E5%25A0%2586%25E7%25B3%2596%2Fduitang.sgmodule",
@@ -3015,7 +3015,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/foodie.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Foodie.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FF%2FFoodie%2Ffoodie.sgmodule",
@@ -3519,7 +3519,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/guiderank.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/GuideRank.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FG%2F%25E7%259B%2596%25E5%25BE%2597%25E6%258E%2592%25E8%25A1%258C%2Fguiderank.sgmodule",
@@ -3537,7 +3537,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/gaoding.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/GaoDing.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FG%2F%25E7%25A8%25BF%25E5%25AE%259A%25E8%25AE%25BE%25E8%25AE%25A1%2Fgaoding.sgmodule",
@@ -3555,7 +3555,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/amap.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Amap.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FG%2F%25E9%25AB%2598%25E5%25BE%25B7%25E5%259C%25B0%25E5%259B%25BE%2Famap.sgmodule",
@@ -3969,7 +3969,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/umetrip.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Umetrip.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FH%2F%25E8%2588%25AA%25E6%2597%2585%25E7%25BA%25B5%25E6%25A8%25AA%2Fumetrip.sgmodule",
@@ -4851,7 +4851,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/kuwo.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Kuwo.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FK%2F%25E9%2585%25B7%25E6%2588%2591%25E9%259F%25B3%25E4%25B9%2590%2Fkuwo.sgmodule",
@@ -4869,7 +4869,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/kugou.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/KuGou.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FK%2F%25E9%2585%25B7%25E7%258B%2597%25E9%259F%25B3%25E4%25B9%2590%2Fkugou.sgmodule",
@@ -4905,7 +4905,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/2bulu.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/2bulu.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FL%2F%25E4%25B8%25A4%25E6%25AD%25A5%25E8%25B7%25AF%2F2bulu.sgmodule",
@@ -5463,7 +5463,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/mkz.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/MKZ.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FM%2F%25E6%25BC%25AB%25E5%25AE%25A2%25E6%25A0%2588%2Fmkz.sgmodule",
@@ -5553,7 +5553,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/mihome.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/MiHome.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FM%2F%25E7%25B1%25B3%25E5%25AE%25B6%2Fmihome.sgmodule",
@@ -5643,7 +5643,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/meitu.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/MeiTu.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FM%2F%25E7%25BE%258E%25E5%259B%25BE%25E7%25A7%2580%25E7%25A7%2580%2Fmeitu.sgmodule",
@@ -5913,7 +5913,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/okx.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/OKX.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FO%2FOKX%2Fokx.sgmodule",
@@ -6003,7 +6003,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/pixiv.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/pixiv.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FP%2Fpixiv%2Fpixiv.sgmodule",
@@ -6309,7 +6309,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/qbb.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Qbb.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FQ%2F%25E4%25BA%25B2%25E5%25AE%259D%25E5%25AE%259D%2Fqbb.sgmodule",
@@ -6615,7 +6615,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/qidian.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/QiDian.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FQ%2F%25E8%25B5%25B7%25E7%2582%25B9%25E8%25AF%25BB%25E4%25B9%25A6%2Fqidian.sgmodule",
@@ -8073,7 +8073,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/vvebo.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/VVebo.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FV%2Fvvebo%2Fvvebo.sgmodule",
@@ -8307,7 +8307,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/wacai.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Wacai.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FW%2F%25E6%258C%2596%25E8%25B4%25A2%25E8%25AE%25B0%25E8%25B4%25A6%2Fwacai.sgmodule",
@@ -8361,7 +8361,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/walmart.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Walmart.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FW%2F%25E6%25B2%2583%25E5%25B0%2594%25E7%258E%259B%2Fwalmart.sgmodule",
@@ -9081,7 +9081,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/xiaoheihe.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/XiaoHeiHe.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FX%2F%25E5%25B0%258F%25E9%25BB%2591%25E7%259B%2592%2Fxiaoheihe.sgmodule",
@@ -9387,7 +9387,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/xunlei.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/XunLei.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FX%2F%25E8%25BF%2585%25E9%259B%25B7%2Fxunlei.sgmodule",
@@ -9585,7 +9585,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/unionpay.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/UnionPay.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FY%2F%25E4%25BA%2591%25E9%2597%25AA%25E4%25BB%2598%2Funionpay.sgmodule",
@@ -10647,7 +10647,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/alipay.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/AliPay.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FZ%2F%25E6%2594%25AF%25E4%25BB%2598%25E5%25AE%259D%2Falipay.sgmodule",
@@ -10899,7 +10899,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/amap.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Amap.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApplet%2FAlipay%2FG%2F%25E9%25AB%2598%25E5%25BE%25B7%25E6%2589%2593%25E8%25BD%25A6%2Famap.sgmodule",
@@ -12843,7 +12843,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/walmart.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Walmart.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApplet%2FWechat%2FW%2F%25E6%25B2%2583%25E5%25B0%2594%25E7%258E%259B%2Fwalmart.sgmodule",
@@ -13437,7 +13437,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/amap.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Amap.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FPlugin%2Famap.sgmodule",
@@ -13599,7 +13599,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/tieba.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Tieba.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FPlugin%2Ftieba.sgmodule",
@@ -13653,7 +13653,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/vvebo.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/VVebo.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FPlugin%2Fvvebo.sgmodule",
