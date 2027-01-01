@@ -902,7 +902,7 @@
   {
     "name": "闲鱼去广告",
     "rawURL": "https://raw.githubusercontent.com/Reukix/ukix/refs/heads/main/Script/FleaMarket.sgmodule",
-    "description": "移除闲鱼广告",
+    "description": "移除闲鱼广告并精简页面（首次启用若不生效需卸载重装闲鱼以清除 AMDC 缓存）",
     "author": {
       "name": "Reukix",
       "url": "https://github.com/Reukix",
@@ -915,12 +915,12 @@
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FReukix%2Fukix%2Frefs%2Fheads%2Fmain%2FScript%2FFleaMarket.sgmodule",
     "isDubious": false,
     "fromMyRepo": true,
-    "_searchKeywords": "闲鱼去广告 移除闲鱼广告 reukix ukix"
+    "_searchKeywords": "闲鱼去广告 移除闲鱼广告并精简页面（首次启用若不生效需卸载重装闲鱼以清除 amdc 缓存） reukix ukix"
   },
   {
     "name": "京东去广告",
     "rawURL": "https://raw.githubusercontent.com/Reukix/ukix/refs/heads/main/Script/JD.sgmodule",
-    "description": "兼容 URL 参数与 POST 路由、明文和 base64 响应，过滤开屏配置和推广楼层；正常业务响应原样放行。",
+    "description": "拦截 api.m.jd.com 非 HTTPS HTTPEx 回落与 dcb 字典压缩，过滤开屏、弹窗挂件、底栏 AI 与推广图标，以及首页/特价/我的推广楼层；正常业务响应原样放行。",
     "author": {
       "name": "Reukix",
       "url": "https://github.com/Reukix",
@@ -933,7 +933,7 @@
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FReukix%2Fukix%2Frefs%2Fheads%2Fmain%2FScript%2FJD.sgmodule",
     "isDubious": false,
     "fromMyRepo": true,
-    "_searchKeywords": "京东去广告 兼容 url 参数与 post 路由、明文和 base64 响应，过滤开屏配置和推广楼层；正常业务响应原样放行。 reukix ukix"
+    "_searchKeywords": "京东去广告 拦截 api.m.jd.com 非 https httpex 回落与 dcb 字典压缩，过滤开屏、弹窗挂件、底栏 ai 与推广图标，以及首页/特价/我的推广楼层；正常业务响应原样放行。 reukix ukix"
   },
   {
     "name": "拼多多去广告",
@@ -956,7 +956,7 @@
   {
     "name": "淘宝去广告",
     "rawURL": "https://raw.githubusercontent.com/Reukix/ukix/refs/heads/main/Script/Taobao.sgmodule",
-    "description": "过滤淘宝开屏广告",
+    "description": "拦截淘宝 AMDC、非 HTTPS 私有连接与 zstd 压缩，过滤开屏、弹窗、首页热词与推广横幅、我的淘宝红包条/领券中心/猜你喜欢。",
     "author": {
       "name": "Reukix",
       "url": "https://github.com/Reukix",
@@ -969,7 +969,7 @@
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FReukix%2Fukix%2Frefs%2Fheads%2Fmain%2FScript%2FTaobao.sgmodule",
     "isDubious": false,
     "fromMyRepo": true,
-    "_searchKeywords": "淘宝去广告 过滤淘宝开屏广告 reukix ukix"
+    "_searchKeywords": "淘宝去广告 拦截淘宝 amdc、非 https 私有连接与 zstd 压缩，过滤开屏、弹窗、首页热词与推广横幅、我的淘宝红包条/领券中心/猜你喜欢。 reukix ukix"
   },
   {
     "name": "美团去广告",
